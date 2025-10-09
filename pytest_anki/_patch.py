@@ -140,6 +140,7 @@ def custom_init_factory(post_ui_setup_callback: PostUISetupCallbackType):
         main_window.app = app
         main_window.pm = profileManager
         main_window.safeMode = False  # disable safe mode, of no use to us
+        main_window.fullscreen = False
         main_window.setupUI()
 
         post_ui_setup_callback(main_window)
